@@ -12,12 +12,12 @@ print(f"The total bill is : $ {bill+tip}")
 #The project with course ends here.
 
 #This is my own addition.
-cobon = input("Enter The cobon For The 40% Discount : ")
-if cobon == "Day02":
+coupon = input("Enter The cobon For The 40% Discount : ")
+if coupon == "Day02":
  discount = bill * 0.40 
  new_bill = bill + tip - discount 
  discount = round(discount , 2)
  print(f"Apllied Your New bill is {new_bill}")
  print(f"Your split Bill after The discount : ${new_bill / person}")
 else :
- print("invalid cobon !")
+ print("invalid coupon! ")
