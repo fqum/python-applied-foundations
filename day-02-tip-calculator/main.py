@@ -9,10 +9,10 @@ the_split = the_tip_per / person
 the_split = round(the_split , 2)
 print(f"your split is {the_split}")
 print(f"The total bill is : $ {bill+tip}")
-cobon = input("Enter The cobon For The 40% Discount : ")
 #The project with course ends here.
 
 #This is my own addition.
+cobon = input("Enter The cobon For The 40% Discount : ")
 if cobon == "Day02":
  discount = bill * 0.40 
  new_bill = bill + tip - discount 
