@@ -52,3 +52,4 @@ for j in password_list :
     password = password + j 
 
 print(f"Your password is : {password}")
+
