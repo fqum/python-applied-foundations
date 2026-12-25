@@ -4,14 +4,14 @@ import hangman_art
 
 print(hangman_art.BANNER)
 chosen_word = random.choice(hangman_words.word_list)
-#print(chosen_word) #if you want to see the random word remove the {#} before thr print
+#print(chosen_word) 
+#if you want to see the random word remove the {#} before the print(chosen_word) 
 
 placeholder = ""
 
 world_length = len(chosen_word)
 for position in range(world_length) :
     placeholder += "_"
-# print(placeholder)
 
 
 game_over = False 
@@ -19,11 +19,12 @@ correct_letters = []
 lives = 6 
 stage_index = 0 
 guessed_letters = [] 
+current_display = placeholder
 
 while not game_over :
     
     display = ""
-    guess = input(f"Word to guess:{display}\nGuess a letter: ").lower()
+    guess = input(f"Word to guess:{current_display}\nGuess a letter: ").lower()
 
     if guess in guessed_letters:
         print(f"You already guessed '{guess}'. Try a different letter.")
@@ -33,7 +34,6 @@ while not game_over :
     guessed_letters.append(guess)
 
 
-    # display = ""
 
     for letter in chosen_word :
         if letter == guess :
@@ -44,6 +44,8 @@ while not game_over :
             display += letter
         else :
             display += "_"
+
+    current_display = display
 
     if guess in chosen_word :
         print("Correct Guessing")
@@ -68,7 +70,7 @@ while not game_over :
     
     if lives == 0 :
             game_over = True
-            print("You lose")
+            print(f"You lose! The word was: {chosen_word}")
 
 
 # python3 /home/furas/handisha/hangman_game/main.py
